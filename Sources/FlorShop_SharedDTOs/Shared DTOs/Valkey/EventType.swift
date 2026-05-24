@@ -6,11 +6,11 @@ public enum ValkeyEventType {
 //        case subscriptionCancelled = "SUBSCRIPTION_CANCELLED"
     }
 
-//    public enum Auth: String, Codable, Sendable {
-//        case userRoleChanged  = "USER_ROLE_CHANGED"
+    public enum Auth: String, Codable, Sendable {
+        case newCompany  = "NEW_COMPANY"
 //        case userDeleted      = "USER_DELETED"
 //        case userLoggedIn     = "USER_LOGGED_IN"
-//    }
+    }
 //
 //    public enum Core: String, Codable, Sendable {
 //        case stockUpdated       = "STOCK_UPDATED"
