@@ -4,6 +4,35 @@
 import CompilerPluginSupport
 import PackageDescription
 
+let androidInteropEnabled = Context.environment["FLORSHOP_ANDROID_INTEROP"] == "1"
+
+let swiftJavaPackages: [Package.Dependency] = androidInteropEnabled
+    ? [
+        .package(
+            url: "https://github.com/swiftlang/swift-java",
+            exact: "0.7.0"
+        )
+    ]
+    : []
+
+let swiftJavaTargetDependencies: [Target.Dependency] = androidInteropEnabled
+    ? [
+        .product(
+            name: "SwiftJava",
+            package: "swift-java"
+        )
+    ]
+    : []
+
+let swiftJavaPlugins: [Target.PluginUsage] = androidInteropEnabled
+    ? [
+        .plugin(
+            name: "JExtractSwiftPlugin",
+            package: "swift-java"
+        )
+    ]
+    : []
+
 let package = Package(
     name: "florshop-dtos",
     platforms: [
@@ -18,29 +47,14 @@ let package = Package(
             targets: ["FlorShopDTOs"]
         ),
     ],
-    dependencies: [
-        .package(
-            url: "https://github.com/swiftlang/swift-java",
-            exact: "0.7.0"
-        ),
-    ],
+    dependencies: swiftJavaPackages,
     targets: [
         // Targets are the basic building blocks of a package, defining a module or a test suite.
         // Targets can depend on other targets in this package and products from dependencies.
         .target(
             name: "FlorShopDTOs",
-            dependencies: [
-                .product(
-                    name: "SwiftJava",
-                    package: "swift-java"
-                ),
-            ],
-            plugins: [
-                .plugin(
-                    name: "JExtractSwiftPlugin",
-                    package: "swift-java"
-                ),
-            ]
+            dependencies: swiftJavaTargetDependencies,
+            plugins: swiftJavaPlugins
         ),
         .testTarget(
             name: "FlorShopDTOsTests",
