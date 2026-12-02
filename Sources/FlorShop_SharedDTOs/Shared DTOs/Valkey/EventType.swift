@@ -7,7 +7,8 @@ public enum ValkeyEventType {
     }
 
     public enum Auth: String, Codable, Sendable {
-        case newCompany  = "NEW_COMPANY"
+        case newCompany       = "NEW_COMPANY"
+        case changeSubsidiary = "CHANGE_SUBSIDIARY"
 //        case userDeleted      = "USER_DELETED"
 //        case userLoggedIn     = "USER_LOGGED_IN"
     }

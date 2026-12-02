@@ -21,12 +21,18 @@ public struct ScopedTokenResponse: Sendable, Codable {
 public struct ScopedTokenWithRefreshResponse: Sendable, Codable {
     public let scopedToken: String
     public let refreshScopedToken: String
+    public let subsidiaryCic: String
+    public let subsidiaryName: String
     
     public init(
         scopedToken: String,
-        refreshScopedToken: String
+        refreshScopedToken: String,
+        subsidiaryCic: String,
+        subsidiaryName: String
     ) {
         self.scopedToken = scopedToken
         self.refreshScopedToken = refreshScopedToken
+        self.subsidiaryCic = subsidiaryCic
+        self.subsidiaryName = subsidiaryName
     }
 }

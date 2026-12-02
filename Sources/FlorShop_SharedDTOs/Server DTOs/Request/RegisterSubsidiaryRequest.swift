@@ -1,12 +1,9 @@
 public struct RegisterSubsidiaryRequest: Sendable, Codable {
     public let subsidiary: SubsidiaryServerDTO
-    public let role: UserSubsidiaryRole
-    
-    public init(
-        subsidiary: SubsidiaryServerDTO,
-        role: UserSubsidiaryRole
-    ) {
+    public let roleCic: String?
+
+    public init(subsidiary: SubsidiaryServerDTO, roleCic: String? = nil) {
         self.subsidiary = subsidiary
-        self.role = role
+        self.roleCic = roleCic
     }
 }

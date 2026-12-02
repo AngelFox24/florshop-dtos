@@ -11,7 +11,7 @@ public struct CreatePlanFeaturesRequest: Sendable, Codable {
     }
 
     public struct FeatureItem: Sendable, Codable {
-        public let key: String
+        public let key: PlanFeatureKey
         public let label: String
         public let isWebVisible: Bool
 
@@ -20,7 +20,7 @@ public struct CreatePlanFeaturesRequest: Sendable, Codable {
         public let valueBool: Bool?
 
         public init(
-            key: String,
+            key: PlanFeatureKey,
             label: String,
             isWebVisible: Bool,
             valueInt: Int? = nil,

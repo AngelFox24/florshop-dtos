@@ -1,15 +1,11 @@
 public struct UpdateUserSubsidiaryRequest: Sendable, Codable {
     public let employeeCic: String
-    public let role: UserSubsidiaryRole
+    public let roleCic: String
     public let status: SubsidiaryUserStatus
-    
-    public init(
-        employeeCic: String,
-        role: UserSubsidiaryRole,
-        status: SubsidiaryUserStatus
-    ) {
+
+    public init(employeeCic: String, roleCic: String, status: SubsidiaryUserStatus) {
         self.employeeCic = employeeCic
-        self.role = role
+        self.roleCic = roleCic
         self.status = status
     }
 }

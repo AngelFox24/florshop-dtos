@@ -1,15 +1,11 @@
 public struct SubsidiaryResponseDTO: Sendable, Codable {
     public let subsidiary_cic: String
     public let name: String
-    public let subsidiary_role: UserSubsidiaryRole
-    
-    public init(
-        subsidiary_cic: String,
-        name: String,
-        subsidiary_role: UserSubsidiaryRole
-    ) {
+    public let role_cic: String
+
+    public init(subsidiary_cic: String, name: String, role_cic: String) {
         self.subsidiary_cic = subsidiary_cic
         self.name = name
-        self.subsidiary_role = subsidiary_role
+        self.role_cic = role_cic
     }
 }

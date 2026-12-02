@@ -1,5 +1,13 @@
+public enum PlanFeatureKey: String, Codable, Hashable, Sendable {
+    case maxProducts = "max_products"
+    case maxCustomers = "max_customers"
+    case maxEmployees = "max_employees"
+    case maxSubsidiaries = "max_subsidiaries"
+    case maxFounders = "max_founders"
+}
+
 public struct PlanLimitDTO: Codable, Sendable {
-    public let key: String
+    public let key: PlanFeatureKey
     public let label: String
     public let isWebVisible: Bool
     public let valueInt: Int?
@@ -7,7 +15,7 @@ public struct PlanLimitDTO: Codable, Sendable {
     public let valueBool: Bool?
     
     public init(
-        key: String,
+        key: PlanFeatureKey,
         label: String,
         isWebVisible: Bool,
         valueInt: Int?,

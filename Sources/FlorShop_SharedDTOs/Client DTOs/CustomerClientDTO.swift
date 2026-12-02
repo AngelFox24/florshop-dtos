@@ -2,6 +2,7 @@ import Foundation
 
 public struct CustomerClientDTO: Sendable, Codable {
     public let customerCic: String
+    public let isActive: Bool
     public let name: String
     public let lastName: String?
     public let totalDebt: Int
@@ -21,6 +22,7 @@ public struct CustomerClientDTO: Sendable, Codable {
     
     public init(
         customerCic: String,
+        isActive: Bool,
         name: String,
         lastName: String?,
         totalDebt: Int,
@@ -39,6 +41,7 @@ public struct CustomerClientDTO: Sendable, Codable {
         updatedAt: Date
     ) {
         self.customerCic = customerCic
+        self.isActive = isActive
         self.name = name
         self.lastName = lastName
         self.totalDebt = totalDebt

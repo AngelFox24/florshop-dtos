@@ -6,17 +6,17 @@ public struct EmployeeServerDTO: Sendable, Codable {
     public let lastName: String?
     public let email: String
     public let phoneNumber: String?
-    public let role: UserSubsidiaryRole
+    public let roleCic: String
     public let active: Bool
     public let imageUrl: String?
-    
+
     public init(
         employeeCic: String?,
         name: String,
         lastName: String?,
         email: String,
         phoneNumber: String?,
-        role: UserSubsidiaryRole,
+        roleCic: String,
         active: Bool,
         imageUrl: String?
     ) {
@@ -25,7 +25,7 @@ public struct EmployeeServerDTO: Sendable, Codable {
         self.lastName = lastName
         self.email = email
         self.phoneNumber = phoneNumber
-        self.role = role
+        self.roleCic = roleCic
         self.active = active
         self.imageUrl = imageUrl
     }
