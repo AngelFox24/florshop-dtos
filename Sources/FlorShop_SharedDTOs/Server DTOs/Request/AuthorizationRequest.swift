@@ -1,11 +1,11 @@
 import Foundation
 
 public struct AuthorizationRequest: Codable, Sendable {
-    public let userCic: String
+    public let employeeCic: String
     public let subsidiaryCic: String
 
-    public init(userCic: String, subsidiaryCic: String) {
-        self.userCic = userCic
+    public init(employeeCic: String, subsidiaryCic: String) {
+        self.employeeCic = employeeCic
         self.subsidiaryCic = subsidiaryCic
     }
 }
