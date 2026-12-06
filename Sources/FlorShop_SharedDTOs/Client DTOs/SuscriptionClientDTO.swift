@@ -1,6 +1,6 @@
 import Foundation
 
-public struct SuscriptionClientDTO: Sendable, Codable {//DTO para web para mostrar los planes
+public struct SuscriptionClientDTO: Sendable, Codable, Equatable {//DTO para web para mostrar los planes
     public let suscriptionCic: String
     public let suscriptionExpireAt: Date
     public let planName: String

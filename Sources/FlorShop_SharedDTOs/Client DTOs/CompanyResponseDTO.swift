@@ -1,4 +1,5 @@
-public struct CompanyResponseDTO: Sendable, Codable {
+public struct CompanyResponseDTO: Sendable, Codable, Equatable, Hashable, Identifiable {
+
     public let company_cic: String
     public let name: String
     public let is_company_owner: Bool
@@ -15,4 +16,10 @@ public struct CompanyResponseDTO: Sendable, Codable {
         self.is_company_owner = is_company_owner
         self.suscription = suscription
     }
+    
+    public func hash(into hasher: inout Hasher) {
+        hasher.combine(company_cic)
+    }
+    
+    public var id: String { company_cic }
 }
