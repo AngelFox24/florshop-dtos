@@ -1,5 +1,4 @@
 public struct CompanyResponseDTO: Sendable, Codable, Equatable, Hashable, Identifiable {
-
     public let company_cic: String
     public let name: String
     public let is_company_owner: Bool
