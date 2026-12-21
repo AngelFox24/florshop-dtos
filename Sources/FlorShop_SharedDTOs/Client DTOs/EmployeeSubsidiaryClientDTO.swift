@@ -2,7 +2,7 @@ import Foundation
 
 public struct EmployeeSubsidiaryClientDTO: Sendable, Codable {
     public let roleCic: String?
-    public let active: Bool
+    public let isActive: Bool
     public let subsidiaryCic: String
     public let employeeCic: String
     public let createdAt: Date
@@ -10,14 +10,14 @@ public struct EmployeeSubsidiaryClientDTO: Sendable, Codable {
 
     public init(
         roleCic: String?,
-        active: Bool,
+        isActive: Bool,
         subsidiaryCic: String,
         employeeCic: String,
         createdAt: Date,
         updatedAt: Date
     ) {
         self.roleCic = roleCic
-        self.active = active
+        self.isActive = isActive
         self.subsidiaryCic = subsidiaryCic
         self.employeeCic = employeeCic
         self.createdAt = createdAt

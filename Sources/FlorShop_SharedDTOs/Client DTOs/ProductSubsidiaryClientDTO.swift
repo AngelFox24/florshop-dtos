@@ -2,7 +2,7 @@ import Foundation
 
 public struct ProductSubsidiaryClientDTO: Sendable, Codable {
     public let id: UUID
-    public let active: Bool
+    public let isActive: Bool
     public let expirationDate: Date?
     public let quantityStock: Int
     public let unitCost: Int
@@ -14,7 +14,7 @@ public struct ProductSubsidiaryClientDTO: Sendable, Codable {
     
     public init(
         id: UUID,
-        active: Bool,
+        isActive: Bool,
         expirationDate: Date?,
         quantityStock: Int,
         unitCost: Int,
@@ -25,7 +25,7 @@ public struct ProductSubsidiaryClientDTO: Sendable, Codable {
         updatedAt: Date
     ) {
         self.id = id
-        self.active = active
+        self.isActive = isActive
         self.expirationDate = expirationDate
         self.quantityStock = quantityStock;
         self.unitCost = unitCost

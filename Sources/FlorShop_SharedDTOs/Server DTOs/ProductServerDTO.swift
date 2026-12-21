@@ -4,7 +4,7 @@ public struct ProductServerDTO: Sendable, Codable {
     public let productCic: String? //Enviar un valor en productCic tiene la intencion de actualizar, de lo contrario si es nulo se crea.
     public let productName: String
     public let barCode: String
-    public let active: Bool
+    public let isActive: Bool
     public let expirationDate: Date?
     public let quantityStock: Int
     public let unitType: UnitType
@@ -16,7 +16,7 @@ public struct ProductServerDTO: Sendable, Codable {
         productCic: String?,
         productName: String,
         barCode: String,
-        active: Bool,
+        isActive: Bool,
         expirationDate: Date?,
         quantityStock: Int,
         unitType: UnitType,
@@ -27,7 +27,7 @@ public struct ProductServerDTO: Sendable, Codable {
         self.productCic = productCic
         self.productName = productName
         self.barCode = barCode
-        self.active = active
+        self.isActive = isActive
         self.expirationDate = expirationDate
         self.quantityStock = quantityStock
         self.unitType = unitType

@@ -3,10 +3,8 @@ import Foundation
 public struct EmployeeClientDTO: Sendable, Codable {
     public let employeeCic: String
     public let name: String
-    public let lastName: String?
-    public let email: String
+    public let lastName: String
     public let phoneNumber: String?
-    public let companyCic: String
     public let imageUrl: String?
     public let createdAt: Date
     public let updatedAt: Date
@@ -14,10 +12,8 @@ public struct EmployeeClientDTO: Sendable, Codable {
     public init(
         employeeCic: String,
         name: String,
-        lastName: String?,
-        email: String,
+        lastName: String,
         phoneNumber: String?,
-        companyCic: String,
         imageUrl: String?,
         createdAt: Date,
         updatedAt: Date
@@ -25,9 +21,7 @@ public struct EmployeeClientDTO: Sendable, Codable {
         self.employeeCic = employeeCic
         self.name = name
         self.lastName = lastName
-        self.email = email
         self.phoneNumber = phoneNumber
-        self.companyCic = companyCic
         self.imageUrl = imageUrl
         self.createdAt = createdAt
         self.updatedAt = updatedAt

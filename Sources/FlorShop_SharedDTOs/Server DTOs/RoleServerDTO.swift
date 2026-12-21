@@ -1,6 +1,6 @@
 import Foundation
 
-public struct CreateRoleRequest: Codable, Sendable {
+public struct RoleServerDTO: Codable, Sendable {
     public let roleCic: String?
     public let roleName: String
     public let permissions: [PermissionKey]
